@@ -1,17 +1,17 @@
-# Conversation : Anthony Bernabeu
+# Conversation: Anthony Bernabeu
 
-Date : 2026-11-28
-GitHub : https://github.com/brnaba-aws
-Communauté : AWS / AWS Labs open source
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : English
+Date: 2026-11-28
+GitHub: https://github.com/brnaba-aws
+Community: AWS / AWS Labs open source
+Channel: LinkedIn – profile
+Status: To contact
+Language: English
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professional (LinkedIn / email) — English*
+*Variant: Professional (LinkedIn / email) — English*
 
 ```
 Subject: pytest-agent-bdd — surveying the agent testing gap, would value your read
@@ -40,47 +40,47 @@ resonates, I'm actively looking for early contributors and testers.
 
 ---
 
-## Contexte
+## Context
 
 I've been following Agent Squad — 7.8k stars is a strong signal that multi-agent orchestration reliability matters to people. Testing that reliability is exactly what I'm working on.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

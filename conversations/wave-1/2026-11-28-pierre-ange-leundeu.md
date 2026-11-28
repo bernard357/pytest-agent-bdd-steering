@@ -1,17 +1,17 @@
-# Conversation : Pierre Ange Leundeu
+# Conversation: Pierre Ange Leundeu
 
-Date : 2026-11-28
-GitHub : https://github.com/lemopian
-Communauté : Seven Mile – co-founder (Paris)
-Canal : LinkedIn – profile (2nd-degree: connect first)
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: https://github.com/lemopian
+Community: Seven Mile – co-founder (Paris)
+Channel: LinkedIn – profile (2nd-degree: connect first)
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 J'ai remarqué ton travail concret chez Seven Mile — serveurs MCP, fork des outils Strands Agents, Terraform AgentCore — tu construis exactement le type de systèmes pour lesquels cet outil est conçu.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

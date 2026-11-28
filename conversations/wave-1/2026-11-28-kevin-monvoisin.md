@@ -1,17 +1,17 @@
-# Conversation : Kevin Monvoisin
+# Conversation: Kevin Monvoisin
 
-Date : 2026-11-28
-GitHub : https://github.com/kevinmonvoisin-reply
-Communauté : AWS Cloud Engineer @ TF1 (Paris)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: https://github.com/kevinmonvoisin-reply
+Community: AWS Cloud Engineer @ TF1 (Paris)
+Channel: LinkedIn – profile
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 J'ai lu ton article sur la construction d'une factory de tests Terraform automatisée avec CI/CD — cette culture de l'automatisation des tests est exactement ce que j'essaie d'apporter aux systèmes agentiques.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

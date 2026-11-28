@@ -1,17 +1,17 @@
-# Conversation : Douwe Maan
+# Conversation: Douwe Maan
 
-Date : 2026-11-28
-GitHub : https://github.com/DouweM
-Communauté : Pydantic AI
-Canal : GitHub / Twitter @DouweM
-Statut : not contacted
-Langue : English
+Date: 2026-11-28
+GitHub: https://github.com/DouweM
+Community: Pydantic AI
+Channel: GitHub / Twitter @DouweM
+Status: not contacted
+Language: English
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Community (GitHub / Discord) — English*
+*Variant: Community (GitHub / Discord) — English*
 
 ```
 Hi Douwe,
@@ -38,47 +38,47 @@ actively looking for early contributors: adapters, templates, API feedback.
 
 ---
 
-## Contexte
+## Context
 
 As AI Lead at Pydantic and a prolific pydantic-ai contributor, you're one of the people best placed to tell me if this solves a real problem.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

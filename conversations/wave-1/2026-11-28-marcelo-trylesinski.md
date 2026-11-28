@@ -1,17 +1,17 @@
-# Conversation : Marcelo Trylesinski
+# Conversation: Marcelo Trylesinski
 
-Date : 2026-11-28
-GitHub : https://github.com/Kludex
-Communauté : Pydantic AI
-Canal : GitHub / Twitter @marcelotryle
-Statut : not contacted
-Langue : English
+Date: 2026-11-28
+GitHub: https://github.com/Kludex
+Community: Pydantic AI
+Channel: GitHub / Twitter @marcelotryle
+Status: not contacted
+Language: English
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Community (GitHub / Discord) — English*
+*Variant: Community (GitHub / Discord) — English*
 
 ```
 Hi Marcelo,
@@ -38,47 +38,47 @@ actively looking for early contributors: adapters, templates, API feedback.
 
 ---
 
-## Contexte
+## Context
 
 I've followed your work on Uvicorn, Starlette, and pydantic-ai — you have a sharp sense of what belongs in the Python ecosystem.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

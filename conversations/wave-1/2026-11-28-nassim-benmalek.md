@@ -1,17 +1,17 @@
-# Conversation : Nassim Benmalek
+# Conversation: Nassim Benmalek
 
-Date : 2026-11-28
-GitHub : https://github.com/xenity
-Communauté : AWS Solutions Architect (France)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: https://github.com/xenity
+Community: AWS Solutions Architect (France)
+Channel: LinkedIn – profile
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 J'ai noté tes ateliers sur Bedrock Agents et Guardrails, et tes forks de Claude Code sur Bedrock — tu es au cœur du problème du test des agents.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

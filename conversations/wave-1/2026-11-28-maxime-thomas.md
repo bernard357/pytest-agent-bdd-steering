@@ -1,17 +1,17 @@
-# Conversation : Maxime Thomas
+# Conversation: Maxime Thomas
 
-Date : 2026-11-28
-GitHub : https://github.com/wascou
-Communauté : AWS Partner SA – Principal (Paris)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: https://github.com/wascou
+Community: AWS Partner SA – Principal (Paris)
+Channel: LinkedIn – profile
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 Ton étude sur 48 bases de code générées et ton argument sur la précision du scope comme levier restant m'ont beaucoup parlé — Gherkin est précisément une réponse à ce problème de précision.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

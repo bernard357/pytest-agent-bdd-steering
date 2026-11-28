@@ -1,17 +1,17 @@
-# Conversation : Sergey Pugachev
+# Conversation: Sergey Pugachev
 
-Date : 2026-11-28
-GitHub : https://github.com/spugachev
-Communauté : Ex-AWS GenAI prototyping (London)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : English
+Date: 2026-11-28
+GitHub: https://github.com/spugachev
+Community: Ex-AWS GenAI prototyping (London)
+Channel: LinkedIn – profile
+Status: To contact
+Language: English
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professional (LinkedIn / email) — English*
+*Variant: Professional (LinkedIn / email) — English*
 
 ```
 Subject: pytest-agent-bdd — surveying the agent testing gap, would value your read
@@ -40,47 +40,47 @@ resonates, I'm actively looking for early contributors and testers.
 
 ---
 
-## Contexte
+## Context
 
 I noticed your work with Strands Agents, LangGraph, and AWS GenAI CDK Constructs — you've clearly thought deeply about the agent tooling stack.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

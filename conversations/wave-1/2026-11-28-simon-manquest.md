@@ -1,17 +1,17 @@
-# Conversation : Simon Manquest
+# Conversation: Simon Manquest
 
-Date : 2026-11-28
-GitHub : —
-Communauté : GOQOU (by Arondor) – Founder & CEO (Marseille)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: —
+Community: GOQOU (by Arondor) – Founder & CEO (Marseille)
+Channel: LinkedIn – profile
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 Avec ton parcours de 18 ans chez Arondor — de Lead SA à CIO/CISO — et ton travail sur l'hébergement de données de santé et le DevSecOps, la conformité comportementale dans les systèmes agentiques me semble directement pertinente.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 

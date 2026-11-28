@@ -1,17 +1,17 @@
-# Conversation : Vivien de Saint Pern
+# Conversation: Vivien de Saint Pern
 
-Date : 2026-11-28
-GitHub : https://github.com/vdesaintpern
-Communauté : AWS Startups – Frontier AI (Paris)
-Canal : LinkedIn – profile
-Statut : To contact
-Langue : Français
+Date: 2026-11-28
+GitHub: https://github.com/vdesaintpern
+Community: AWS Startups – Frontier AI (Paris)
+Channel: LinkedIn – profile
+Status: To contact
+Language: French
 
 ---
 
-## Message envoyé
+## Message sent
 
-*Variante : Professionnel (LinkedIn / email) — français*
+*Variant: Professional (LinkedIn / email) — French*
 
 ```
 Objet : pytest-agent-bdd — sondage sur le test des systèmes agentiques, ton avis m'intéresse
@@ -32,47 +32,47 @@ Avant d'aller plus loin, je veux savoir si ce problème est réellement ressenti
 
 ---
 
-## Contexte
+## Context
 
 Je sais que tu co-organises les meetups parisiens sur les agents IA en production avec Alan et Qovery — tester la conformité comportementale me semble un sujet naturel pour cette communauté.
 
 ---
 
-## Réponse
+## Reply
 
-*(pas encore reçue)*
+*(not received yet)*
 
 ---
 
-## A déployé des agents en production
+## Has deployed agents in production
 
 —
 
-## A vécu une régression comportementale
+## Has experienced behavioral regression
 
 —
 
-## Approche de test actuelle
+## Current testing approach
 
 —
 
-## Point le plus douloureux
+## Most painful part
 
 —
 
-## Réaction
+## Reaction
 
 —
 
-## Souhaite contribuer ou tester
+## Would contribute or test
 
 —
 
-## Ce qui l'en empêcherait
+## What would stop them
 
 —
 
-## Suite
+## Follow-up
 
 —
 
