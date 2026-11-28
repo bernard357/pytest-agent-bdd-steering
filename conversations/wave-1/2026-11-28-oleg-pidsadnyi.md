@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/olegpidsadnyi
 Community: pytest-bdd
-Channel: GitHub PR/issue comment — but no recent activity to anchor on; qualify via LinkedIn first
+Channel: GitHub issue on pytest-agent-bdd tagging @olegpidsadnyi (no LinkedIn found)
 Status: not contacted
 Language: English
 
@@ -11,8 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: GitHub PR/issue comment — English*
-*Delivery note: Oleg has no recent open issues or PRs to comment on naturally. His GitHub profile shows no LinkedIn. Best approach: open a GitHub issue on pytest-agent-bdd that explicitly invites his input, or search LinkedIn separately for "Oleg Pidsadnyi pytest".*
+*Variant: GitHub issue on pytest-agent-bdd — English*
+*Delivery note: Open one issue on bernard357/pytest-agent-bdd with title "Extending pytest-agent-bdd to agentic systems — feedback from a pytest-bdd contributor" and tag @olegpidsadnyi in the body. As original author of pytest-bdd, his notification will carry weight — keep the issue body respectful of that.*
 
 ```
 Hi Oleg,

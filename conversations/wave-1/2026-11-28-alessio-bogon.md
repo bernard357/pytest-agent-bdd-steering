@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/youtux
 Community: pytest-bdd
-Channel: GitHub discussion
+Channel: GitHub issue on pytest-agent-bdd tagging @youtux (LinkedIn `in/alessio-bogon-11037a62` as backup)
 Status: not contacted
 Language: English
 
@@ -11,7 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: Community (GitHub / Discord) — English*
+*Variant: GitHub issue on pytest-agent-bdd — English*
+*Delivery note: Open one issue on bernard357/pytest-agent-bdd with title "Extending pytest-agent-bdd to agentic systems — feedback from a pytest-bdd contributor" and tag @youtux in the body. LinkedIn `in/alessio-bogon-11037a62` as backup if no reply within 10 days.*
 
 ```
 Hi Alessio,
@@ -26,7 +27,7 @@ this by hand, every time, with bespoke scripts.
 I'm surveying whether this is a widely felt problem before going further.
 I built a pre-alpha called pytest-agent-bdd — Gherkin feature files as executable
 behavioral contracts for agents, running in CI alongside existing pytest tests.
-If you already use pytest-bdd, you're 80% of the way there.
+Since you already use pytest-bdd, you're 80% of the way there.
 
 pip install pytest-agent-bdd
 https://github.com/bernard357/pytest-agent-bdd

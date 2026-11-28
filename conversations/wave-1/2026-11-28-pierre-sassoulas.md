@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/Pierre-Sassoulas
 Community: pytest-bdd
-Channel: GitHub PR/issue comment — PR #822 (open, authored by Pierre) is the natural anchor
+Channel: GitHub issue on pytest-agent-bdd tagging @Pierre-Sassoulas (search LinkedIn "Pierre Sassoulas pylint" as backup)
 Status: not contacted
 Language: English
 
@@ -11,8 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: GitHub PR/issue comment — English*
-*Delivery note: Comment on PR #822 (https://github.com/pytest-dev/pytest-bdd/pull/822) which Pierre authored and is currently open. Keep the comment brief — acknowledge the PR, then introduce yourself and the question.*
+*Variant: GitHub issue on pytest-agent-bdd — English*
+*Delivery note: Open one issue on bernard357/pytest-agent-bdd with title "Extending pytest-agent-bdd to agentic systems — feedback from a pytest-bdd contributor" and tag @Pierre-Sassoulas in the body. Do not comment on his PR #822 — off-topic comments on someone else's PR are bad etiquette. LinkedIn search "Pierre Sassoulas pylint" as backup if no reply within 10 days.*
 
 ```
 Hi Pierre,

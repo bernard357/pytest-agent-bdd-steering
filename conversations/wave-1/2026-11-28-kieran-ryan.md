@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/kieran-ryan
 Community: pytest-bdd
-Channel: GitHub PR/issue comment — no open PRs by Kieran; approach via a comment on an issue he recently engaged with
+Channel: GitHub issue on pytest-agent-bdd tagging @kieran-ryan (no LinkedIn found)
 Status: not contacted
 Language: English
 
@@ -11,8 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: GitHub PR/issue comment — English*
-*Delivery note: Kieran has no open PRs right now. Best approach: open a focused GitHub issue on pytest-agent-bdd and tag him (@kieran-ryan), or comment on the most recent issue where he was active.*
+*Variant: GitHub issue on pytest-agent-bdd — English*
+*Delivery note: Open one issue on bernard357/pytest-agent-bdd with title "Extending pytest-agent-bdd to agentic systems — feedback from a pytest-bdd contributor" and tag @kieran-ryan in the body.*
 
 ```
 Hi Kieran,
