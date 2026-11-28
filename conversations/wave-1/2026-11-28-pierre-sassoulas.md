@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/Pierre-Sassoulas
 Community: pytest-bdd
-Channel: GitHub
+Channel: GitHub PR/issue comment — PR #822 (open, authored by Pierre) is the natural anchor
 Status: not contacted
 Language: English
 
@@ -11,7 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: Community (GitHub / Discord) — English*
+*Variant: GitHub PR/issue comment — English*
+*Delivery note: Comment on PR #822 (https://github.com/pytest-dev/pytest-bdd/pull/822) which Pierre authored and is currently open. Keep the comment brief — acknowledge the PR, then introduce yourself and the question.*
 
 ```
 Hi Pierre,

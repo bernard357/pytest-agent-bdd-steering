@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/olegpidsadnyi
 Community: pytest-bdd
-Channel: GitHub
+Channel: GitHub PR/issue comment — but no recent activity to anchor on; qualify via LinkedIn first
 Status: not contacted
 Language: English
 
@@ -11,7 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: Community (GitHub / Discord) — English*
+*Variant: GitHub PR/issue comment — English*
+*Delivery note: Oleg has no recent open issues or PRs to comment on naturally. His GitHub profile shows no LinkedIn. Best approach: open a GitHub issue on pytest-agent-bdd that explicitly invites his input, or search LinkedIn separately for "Oleg Pidsadnyi pytest".*
 
 ```
 Hi Oleg,

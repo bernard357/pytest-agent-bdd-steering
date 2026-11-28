@@ -3,7 +3,7 @@
 Date: 2026-11-28
 GitHub: https://github.com/kieran-ryan
 Community: pytest-bdd
-Channel: GitHub
+Channel: GitHub PR/issue comment — no open PRs by Kieran; approach via a comment on an issue he recently engaged with
 Status: not contacted
 Language: English
 
@@ -11,7 +11,8 @@ Language: English
 
 ## Message sent
 
-*Variant: Community (GitHub / Discord) — English*
+*Variant: GitHub PR/issue comment — English*
+*Delivery note: Kieran has no open PRs right now. Best approach: open a focused GitHub issue on pytest-agent-bdd and tag him (@kieran-ryan), or comment on the most recent issue where he was active.*
 
 ```
 Hi Kieran,
