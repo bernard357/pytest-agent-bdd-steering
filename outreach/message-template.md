@@ -16,6 +16,49 @@ The project is pre-alpha. Be transparent about that. What you're asking for is 1
 
 ---
 
+## Human-written reference — Pydantic AI / personal network variant
+
+This message was written by Bernard for Douwe Maan on Nov-29 and is the preferred
+model for Pydantic AI contacts and personal network contacts going forward.
+It is warmer, more specific about the problem, and reads like a real letter.
+Use it as the base and adapt the opening paragraph per contact.
+
+```
+Subject: pytest-agent-bdd — surveying the agent testing gap, would value your read
+
+Hi [first name],
+
+[Opening paragraph — 2 sentences: (1) acknowledge their specific work genuinely,
+(2) bridge to the shared problem.]
+
+Today, I observe that many teams tackle with agentic behavior one defect at a time.
+Ad hoc responses close gaps with custom code and urgent patches. More importantly,
+it is difficult to test the sequence of actions, e.g., usage of a tool, or absence
+of it, etc. Maybe we need better ways to contract with agents on their expected
+behavior.
+
+I'm surveying whether this is a widely felt problem before going further. To make
+this more real, I started with a pre-alpha package called pytest-agent-bdd. Purpose
+is to write Gherkin feature files for clarifying expected behavior, to implement
+scenario steps in python and to integrate seamlessly in existing testing tools. If
+you already use pytest-bdd, you're 80% of the way there.
+
+pip install pytest-agent-bdd
+
+https://github.com/bernard357/pytest-agent-bdd
+
+Does this match a problem you've actually hit? I'd value your honest read, even if
+this is a push back like "this doesn't solve anything I need." Else, let me know if
+you think that Gherkin could help people deliver better agentic systems. Of course,
+any guidance that you can provide is welcome.
+
+Respectfully,
+
+--Bernard
+```
+
+---
+
 ## Community variant (GitHub discussion / Discord)
 
 ```
